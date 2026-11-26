@@ -1,3 +1,6 @@
+from unittest import result
+
+
 def count_words(text):
     words = text.lower().split()
     say={}
@@ -9,4 +12,15 @@ def count_words(text):
             say[word] = 1
 
     return say
-user_text = input("Enter a text: ")
+text = input("Enter a text: ")
+print(count_words(text))
+print(result)
+
+encoxsoz = ""
+encoxsay = 0
+for word, count in result.items():
+    if count > encoxsay:
+        encoxsoz = word
+        encoxsay = count
+
+print("en cox soz :", encoxsoz)
